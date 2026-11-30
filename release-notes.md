@@ -2,7 +2,7 @@
 ---
 
 
-## [6.11.0](https://github.com/spongebobmoviept-lab/rea/compare/rea-agents-6.10.1...rea-agents-6.11.0) (2026-11-29)
+## [6.11.0](https://github.com/spongebobmoviept-lab/rea/compare/rea-agents-6.10.1...rea-agents-6.11.0) (2026-11-30)
 
 
 ### ⚠ BREAKING CHANGES
@@ -533,6 +533,7 @@
 * **javascript:** validate literal options.port on net and tls connects ([#14760](https://github.com/spongebobmoviept-lab/rea/issues/14760)) ([352f608](https://github.com/spongebobmoviept-lab/rea/commit/352f6085e50325a31185affad68c4f8ec53d5a6f))
 * **javascript:** verify Expo context getter ownership ([#13803](https://github.com/spongebobmoviept-lab/rea/issues/13803)) ([8c16d7d](https://github.com/spongebobmoviept-lab/rea/commit/8c16d7d18f71c0057240db4122c5df9a8b907a95))
 * **keyed-archive:** preflight the XML decode budget ([#14999](https://github.com/spongebobmoviept-lab/rea/issues/14999)) ([2430ff7](https://github.com/spongebobmoviept-lab/rea/commit/2430ff7d503f638b1b189d1f118bc6f62d489748))
+* **kuna:** classify a spec-scan stop by the recorded interruption ([#15137](https://github.com/spongebobmoviept-lab/rea/issues/15137)) ([5dd95a0](https://github.com/spongebobmoviept-lab/rea/commit/5dd95a0c1ca7f79ea19d91de71c8f42dc5341d5e))
 * **labview:** read section names past the declared block-info extent ([#14970](https://github.com/spongebobmoviept-lab/rea/issues/14970)) ([8e057e0](https://github.com/spongebobmoviept-lab/rea/commit/8e057e08d6e1a9590e745af39ad0d63aa46ba431))
 * **limits:** apply producer.output_bytes within each producer's maximum ([#14668](https://github.com/spongebobmoviept-lab/rea/issues/14668)) ([05e5c91](https://github.com/spongebobmoviept-lab/rea/commit/05e5c915263b766dfcdc03319723f2ca40d9b420))
 * **limits:** budget Rust dependency parser ceilings per call ([#14666](https://github.com/spongebobmoviept-lab/rea/issues/14666)) ([1557159](https://github.com/spongebobmoviept-lab/rea/commit/155715942e6d8f549bb240529b887e0f86457d2b))
@@ -579,6 +580,7 @@
 * **native:** bound Android packed relocations with max_structure_bytes ([#14788](https://github.com/spongebobmoviept-lab/rea/issues/14788)) ([47875ba](https://github.com/spongebobmoviept-lab/rea/commit/47875ba073c5c6049e5cce67ff72aeb5a8f876b5))
 * **native:** decode Objective-C categories that Swift lists in __objc_catlist2 ([#14025](https://github.com/spongebobmoviept-lab/rea/issues/14025)) ([94c1c6a](https://github.com/spongebobmoviept-lab/rea/commit/94c1c6aec0b65fc34c6e0516a7330ac24f38a11f))
 * **native:** do not count an object file's LINKEDIT tables as misplaced ([#14933](https://github.com/spongebobmoviept-lab/rea/issues/14933)) ([1adba0f](https://github.com/spongebobmoviept-lab/rea/commit/1adba0f4172fb037caeb0285866c9a8f1bed5b7c))
+* **native:** keep MIPS64 relocated initializers unresolved ([#15106](https://github.com/spongebobmoviept-lab/rea/issues/15106)) ([5c11199](https://github.com/spongebobmoviept-lab/rea/commit/5c11199c59a3b2faadf97b50ef5fa43023ca0895))
 * **native:** label XML plists that file calls data as xml ([#12910](https://github.com/spongebobmoviept-lab/rea/issues/12910)) ([f03cce9](https://github.com/spongebobmoviept-lab/rea/commit/f03cce9c01d184ffade34dcb36fd05c0c0350a5e))
 * **native:** preserve Apple tool diagnostics across macOS versions ([a9d1031](https://github.com/spongebobmoviept-lab/rea/commit/a9d103167484234027415cf7816f4bd8335bf8a7))
 * **native:** preserve bundle provenance in partial reports ([9ffaca5](https://github.com/spongebobmoviept-lab/rea/commit/9ffaca54477d33c0f41f7042688b8e11f08d25b0))
@@ -654,6 +656,8 @@
 * **setup:** preserve native Codex registration settings ([#15119](https://github.com/spongebobmoviept-lab/rea/issues/15119)) ([3928b39](https://github.com/spongebobmoviept-lab/rea/commit/3928b3981aced0950072dcdbcaceead901f3d577))
 * **setup:** preserve unresolved registration settings ([#13573](https://github.com/spongebobmoviept-lab/rea/issues/13573)) ([df87857](https://github.com/spongebobmoviept-lab/rea/commit/df8785796fc868c452652f9ed912fc9fa84cffa6))
 * **setup:** prove the REA script under both path traversal semantics ([956074b](https://github.com/spongebobmoviept-lab/rea/commit/956074b20e56c45427fa06a4b100da2c540f9e36))
+* **setup:** read Amp workspace MCP settings ([#15102](https://github.com/spongebobmoviept-lab/rea/issues/15102)) ([993c693](https://github.com/spongebobmoviept-lab/rea/commit/993c693bc18018cf0260b8523577dbe86cf4c78c))
+* **setup:** read Devin project MCP configuration ([#15101](https://github.com/spongebobmoviept-lab/rea/issues/15101)) ([7e71400](https://github.com/spongebobmoviept-lab/rea/commit/7e71400a7c8af3e32107dbcc3b10e566e2a4345b))
 * **setup:** recognize DSH registrations nested in Cordis groups ([#13037](https://github.com/spongebobmoviept-lab/rea/issues/13037)) ([9fd8c8d](https://github.com/spongebobmoviept-lab/rea/commit/9fd8c8d90331a16164a9849d56bf84ed8682b139))
 * **setup:** refresh Aube launchers whose runtime changed ([b35c0c1](https://github.com/spongebobmoviept-lab/rea/commit/b35c0c168e5a2e6b9798a4927d5dd4c46762bb43))
 * **setup:** refresh registrations of another installed REA package ([263d03d](https://github.com/spongebobmoviept-lab/rea/commit/263d03d915dcfe1240b88df9647c1c7e3456e3ec)), refs [#15022](https://github.com/spongebobmoviept-lab/rea/issues/15022)
@@ -665,6 +669,7 @@
 * **setup:** support Antigravity workspace .agents/mcp_config.json ([#15125](https://github.com/spongebobmoviept-lab/rea/issues/15125)) ([43f7680](https://github.com/spongebobmoviept-lab/rea/commit/43f7680c1f5a9323484fe796cd17f82a333fb2fb))
 * **setup:** take an emptied JSONC object's trailing comma gap ([d41d103](https://github.com/spongebobmoviept-lab/rea/commit/d41d1032d959733c731b61020f16a3f9f2f6dbd0))
 * **setup:** unify OpenCode layer resolution and alias ownership ([#13226](https://github.com/spongebobmoviept-lab/rea/issues/13226)) ([d6c4776](https://github.com/spongebobmoviept-lab/rea/commit/d6c4776e651474728b17f984346bdf4481d1b55e))
+* **setup:** use native Copilot configuration for VS Code ([#15098](https://github.com/spongebobmoviept-lab/rea/issues/15098)) ([3474d40](https://github.com/spongebobmoviept-lab/rea/commit/3474d4048922c4f0e10848a37c6aa22e4e42b9d4))
 * **setup:** use Windows launch settings for registration deadlines ([#13512](https://github.com/spongebobmoviept-lab/rea/issues/13512)) ([411f8a4](https://github.com/spongebobmoviept-lab/rea/commit/411f8a434275228a5ba735211773a7587f3dbcd1))
 * **setup:** verify restored files before reporting rollback ([#13491](https://github.com/spongebobmoviept-lab/rea/issues/13491)) ([a329ce6](https://github.com/spongebobmoviept-lab/rea/commit/a329ce621af3b4d25a8205c0d014aa17b706f746))
 * **setup:** verify the effective OpenCode project launcher ([#13538](https://github.com/spongebobmoviept-lab/rea/issues/13538)) ([d185754](https://github.com/spongebobmoviept-lab/rea/commit/d1857543f3caecbc3db6734b7c54adb814898aa4))
