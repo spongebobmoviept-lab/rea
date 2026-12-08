@@ -2,7 +2,7 @@
 ---
 
 
-## [7.1.0](https://github.com/spongebobmoviept-lab/rea/compare/rea-agents-7.0.0...rea-agents-7.1.0) (2026-12-07)
+## [7.1.0](https://github.com/spongebobmoviept-lab/rea/compare/rea-agents-7.0.0...rea-agents-7.1.0) (2026-12-08)
 
 
 ### ⚠ BREAKING CHANGES
@@ -1362,6 +1362,8 @@
 * share analysis delivery schema factories ([#17926](https://github.com/spongebobmoviept-lab/rea/issues/17926)) ([3793254](https://github.com/spongebobmoviept-lab/rea/commit/379325454adfbc6fe00c8d4ebb2181443017dea9))
 * share API contract format failures ([#17995](https://github.com/spongebobmoviept-lab/rea/issues/17995)) ([6560f4e](https://github.com/spongebobmoviept-lab/rea/commit/6560f4e7848fa9980dbe847fe3dc882df25e9a38))
 * share application comparison coverage projection ([#17683](https://github.com/spongebobmoviept-lab/rea/issues/17683)) ([10ed3fd](https://github.com/spongebobmoviept-lab/rea/commit/10ed3fde0869809cf5bc9106e24df742f05343e5))
+* share artifact file-size constraints ([#18018](https://github.com/spongebobmoviept-lab/rea/issues/18018)) ([0740b0b](https://github.com/spongebobmoviept-lab/rea/commit/0740b0b982250dc2aa51866cbfcd6a89bc7871c6))
+* share artifact reader coverage projection ([#18014](https://github.com/spongebobmoviept-lab/rea/issues/18014)) ([cbe4631](https://github.com/spongebobmoviept-lab/rea/commit/cbe4631e03e0ab159af3d2bf6ddea27116006ef0))
 * share BAML summary presence counts ([#17631](https://github.com/spongebobmoviept-lab/rea/issues/17631)) ([fe37ded](https://github.com/spongebobmoviept-lab/rea/commit/fe37ded961435ceead1142a6e41bba43e6aa0a8a))
 * share binary reader byte view construction ([#17959](https://github.com/spongebobmoviept-lab/rea/issues/17959)) ([469ad32](https://github.com/spongebobmoviept-lab/rea/commit/469ad3233f1a6c7710ffaabdfdd4b5028d6a2703))
 * share browser observation admission checks ([#17958](https://github.com/spongebobmoviept-lab/rea/issues/17958)) ([95c6907](https://github.com/spongebobmoviept-lab/rea/commit/95c69076ec6482e4ca7cba8d3fefce72fd580e1a))
@@ -1382,6 +1384,7 @@
 * share exact native integer conversion ([#17950](https://github.com/spongebobmoviept-lab/rea/issues/17950)) ([adb4f16](https://github.com/spongebobmoviept-lab/rea/commit/adb4f16ee02c71b456250d08cebac9c580c6e8ad))
 * share feature seed array search frames ([#17978](https://github.com/spongebobmoviept-lab/rea/issues/17978)) ([683d255](https://github.com/spongebobmoviept-lab/rea/commit/683d255e8e600a75e3da5b1595f4bf41f71f2e95))
 * share fixed-width binary word formatting ([#17956](https://github.com/spongebobmoviept-lab/rea/issues/17956)) ([cb39274](https://github.com/spongebobmoviept-lab/rea/commit/cb39274aada7b048de669dd2582811f587b373e8))
+* share Ghidra launch duration parsing ([#18016](https://github.com/spongebobmoviept-lab/rea/issues/18016)) ([4288ac2](https://github.com/spongebobmoviept-lab/rea/commit/4288ac294d53512b0356d823aca775ff428f03e0))
 * share Go metadata page construction ([#17922](https://github.com/spongebobmoviept-lab/rea/issues/17922)) ([80c8739](https://github.com/spongebobmoviept-lab/rea/commit/80c873971fda03b484615b14ff15e52b084293ef))
 * share GPU view field matching ([#17675](https://github.com/spongebobmoviept-lab/rea/issues/17675)) ([525e8a0](https://github.com/spongebobmoviept-lab/rea/commit/525e8a09d7334f9b4457411c279df7b409e42067))
 * share handheld ROM hex formatting ([#17935](https://github.com/spongebobmoviept-lab/rea/issues/17935)) ([8e7ba25](https://github.com/spongebobmoviept-lab/rea/commit/8e7ba2599e16d7d635f4aa60cac03b2ee83538e8))
@@ -1410,6 +1413,7 @@
 * share native export text name matching ([#17849](https://github.com/spongebobmoviept-lab/rea/issues/17849)) ([2f5d7e4](https://github.com/spongebobmoviept-lab/rea/commit/2f5d7e4af2d11e8960d22e5a39bb8a96c4e9608d))
 * share native observation context page construction ([#17861](https://github.com/spongebobmoviept-lab/rea/issues/17861)) ([dce9478](https://github.com/spongebobmoviept-lab/rea/commit/dce94785fe2a1874778510a8683bd4f5957db578))
 * share native operation serialization ([#18001](https://github.com/spongebobmoviept-lab/rea/issues/18001)) ([d2a3329](https://github.com/spongebobmoviept-lab/rea/commit/d2a3329a2f14cc76f2de6fa2112b55bfa912e54d))
+* share native runtime cleanup retries ([#18013](https://github.com/spongebobmoviept-lab/rea/issues/18013)) ([a1c626f](https://github.com/spongebobmoviept-lab/rea/commit/a1c626f0ebd4fb69a823c68de644ef014e52dc2c))
 * share NativeAOT hydration budget classification ([#17952](https://github.com/spongebobmoviept-lab/rea/issues/17952)) ([739308a](https://github.com/spongebobmoviept-lab/rea/commit/739308a96be330a0d01833ade8624aabc7b09050))
 * share nonpartial change graph coverage ([#17717](https://github.com/spongebobmoviept-lab/rea/issues/17717)) ([74e3395](https://github.com/spongebobmoviept-lab/rea/commit/74e3395e0ea63a3e493722e363c95454f1fa2a02))
 * share obligation authority reference merges ([#17691](https://github.com/spongebobmoviept-lab/rea/issues/17691)) ([af3bafd](https://github.com/spongebobmoviept-lab/rea/commit/af3bafdd089eb65b72bad48707b83a5d57b3900f))
@@ -1439,6 +1443,7 @@
 * share source-map declaration count increments ([#17696](https://github.com/spongebobmoviept-lab/rea/issues/17696)) ([c0e4a24](https://github.com/spongebobmoviept-lab/rea/commit/c0e4a24c4953c61d7973442280773975df7f5e8b))
 * share source-map decoder close errors ([#18005](https://github.com/spongebobmoviept-lab/rea/issues/18005)) ([c45c300](https://github.com/spongebobmoviept-lab/rea/commit/c45c3000627e9a995ddf49772ac70ad98b01a02c))
 * share source-to-bundle path matching ([#17735](https://github.com/spongebobmoviept-lab/rea/issues/17735)) ([66d6026](https://github.com/spongebobmoviept-lab/rea/commit/66d6026e70037523e7d523501d3fc85e63483873))
+* share stable ELF artifact inspection ([#18015](https://github.com/spongebobmoviept-lab/rea/issues/18015)) ([fef7eaf](https://github.com/spongebobmoviept-lab/rea/commit/fef7eafcf48b396933723e48211f97cbfe5fb568))
 * share strict line framing for APT and dpkg ([#17882](https://github.com/spongebobmoviept-lab/rea/issues/17882)) ([d009fc4](https://github.com/spongebobmoviept-lab/rea/commit/d009fc49f06e49c610c8a7f01980185542be9876))
 * share summary text truncation notices ([#17904](https://github.com/spongebobmoviept-lab/rea/issues/17904)) ([c228014](https://github.com/spongebobmoviept-lab/rea/commit/c228014ae4fe05d19b87f29312f3c73bb111b7d3))
 * share TAR declaration projection across comparison sides ([#17852](https://github.com/spongebobmoviept-lab/rea/issues/17852)) ([bd73e45](https://github.com/spongebobmoviept-lab/rea/commit/bd73e4532cd49753fb5d59291eae76bddadd60d5))
@@ -1510,6 +1515,7 @@
 * **unityfs:** share compressed block decoding ([#15490](https://github.com/spongebobmoviept-lab/rea/issues/15490)) ([54e6bbd](https://github.com/spongebobmoviept-lab/rea/commit/54e6bbdd208edfbcfc8f7c430e09f1da2e4b6cf7))
 * **unityfs:** share compression codec selection ([#15957](https://github.com/spongebobmoviept-lab/rea/issues/15957)) ([13feb8c](https://github.com/spongebobmoviept-lab/rea/commit/13feb8c1be1d2f23718dd8fe808a4ebc2d8f01c2))
 * use bounded-list counts for managed inventory notices ([#17638](https://github.com/spongebobmoviept-lab/rea/issues/17638)) ([e346461](https://github.com/spongebobmoviept-lab/rea/commit/e3464610bd94d8b8d0852d5961a63d628d5e937e))
+* use parsed artifact input directly ([#18017](https://github.com/spongebobmoviept-lab/rea/issues/18017)) ([48c9997](https://github.com/spongebobmoviept-lab/rea/commit/48c999781cba92524f2b78b4ebf41ed88f85ce29))
 * use the same resource omission counts for warnings and coverage ([#17874](https://github.com/spongebobmoviept-lab/rea/issues/17874)) ([0329961](https://github.com/spongebobmoviept-lab/rea/commit/0329961163fa305f9ae9a492275033399e049b52))
 * **utmp:** reuse the parsed record layout ([#16941](https://github.com/spongebobmoviept-lab/rea/issues/16941)) ([4daa06d](https://github.com/spongebobmoviept-lab/rea/commit/4daa06d30e432d5bfda844c4872cceb340aede89))
 * **utmp:** share endian profile layouts ([#15713](https://github.com/spongebobmoviept-lab/rea/issues/15713)) ([31ccc8b](https://github.com/spongebobmoviept-lab/rea/commit/31ccc8ba515b55c79a07555d27b99c8d2a1d4828))
