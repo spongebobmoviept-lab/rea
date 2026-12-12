@@ -2,7 +2,7 @@
 ---
 
 
-## [7.1.0](https://github.com/spongebobmoviept-lab/rea/compare/rea-agents-7.0.0...rea-agents-7.1.0) (2026-12-11)
+## [7.1.0](https://github.com/spongebobmoviept-lab/rea/compare/rea-agents-7.0.0...rea-agents-7.1.0) (2026-12-12)
 
 
 ### ⚠ BREAKING CHANGES
@@ -441,6 +441,7 @@
 
 * **analysis-view:** bound JavaScript fact group sorting for small pages ([#15265](https://github.com/spongebobmoviept-lab/rea/issues/15265)) ([72d2b74](https://github.com/spongebobmoviept-lab/rea/commit/72d2b749459819adf7fd20b4cf3db70f717f7c53))
 * **analysis-view:** count JavaScript fact group nodes without retaining ID sets ([#15261](https://github.com/spongebobmoviept-lab/rea/issues/15261)) ([88eaed6](https://github.com/spongebobmoviept-lab/rea/commit/88eaed6fa7401fbdbadcfab8d06cb8a13156c948))
+* **analysis-view:** reduce path glob work when paging inventories ([#19104](https://github.com/spongebobmoviept-lab/rea/issues/19104)) ([89261e5](https://github.com/spongebobmoviept-lab/rea/commit/89261e54337d004d1aceec92b9660152b8c842f8))
 * **analysis-view:** reuse the owner's sealed JavaScript result without a graph walk ([#16864](https://github.com/spongebobmoviept-lab/rea/issues/16864)) ([7b1d174](https://github.com/spongebobmoviept-lab/rea/commit/7b1d1749e6d76a700e2ed0df8c65c5e06f113d50))
 * **analysis-view:** stream indexed JavaScript fact matches in graph order ([#15267](https://github.com/spongebobmoviept-lab/rea/issues/15267)) ([f7bfa77](https://github.com/spongebobmoviept-lab/rea/commit/f7bfa770f35c539bce0f5d4a4fe896c19738ba80))
 * **apple:** build only the requested asset catalog page ([#14032](https://github.com/spongebobmoviept-lab/rea/issues/14032)) ([525b766](https://github.com/spongebobmoviept-lab/rea/commit/525b766213a4a44c0a9a0a8924e9a8189b166d8b))
@@ -645,6 +646,7 @@
 * **artifacts:** compare root digest schemes directly ([#17299](https://github.com/spongebobmoviept-lab/rea/issues/17299)) ([9391464](https://github.com/spongebobmoviept-lab/rea/commit/93914646899e3fdd2c96aa7c45b43cf53a9c19bb))
 * **artifact:** share one-sided comparison result construction ([#18900](https://github.com/spongebobmoviept-lab/rea/issues/18900)) ([c4a6bfa](https://github.com/spongebobmoviept-lab/rea/commit/c4a6bfa829c5c83f088073358a0e50425f969c8a))
 * **artifact:** simplify comparison exclusion reasons ([#16458](https://github.com/spongebobmoviept-lab/rea/issues/16458)) ([8ed9546](https://github.com/spongebobmoviept-lab/rea/commit/8ed9546809e288066cba9a4d65b728d3d1f98b72))
+* **artifacts:** register shared preparation operations once ([#19193](https://github.com/spongebobmoviept-lab/rea/issues/19193)) ([1d28834](https://github.com/spongebobmoviept-lab/rea/commit/1d288341e74769c13d55d5e879fe0ed3f2612959))
 * **artifacts:** reuse canonical clustering limitation order ([#18662](https://github.com/spongebobmoviept-lab/rea/issues/18662)) ([a9289b8](https://github.com/spongebobmoviept-lab/rea/commit/a9289b852f3232f3aae4f8caeb6791cd9ce7f12e))
 * **artifacts:** reuse canonical comparison path order ([#18869](https://github.com/spongebobmoviept-lab/rea/issues/18869)) ([8ea8976](https://github.com/spongebobmoviept-lab/rea/commit/8ea89761d442762f893d45f2bf3731bf0dcbdde7))
 * **artifacts:** reuse canonical occurrence type ([#16644](https://github.com/spongebobmoviept-lab/rea/issues/16644)) ([2ac3716](https://github.com/spongebobmoviept-lab/rea/commit/2ac3716899c5fbab0856ca1864eeda5137206585))
@@ -708,6 +710,7 @@
 * **bink:** share table layout results ([#15736](https://github.com/spongebobmoviept-lab/rea/issues/15736)) ([67a4531](https://github.com/spongebobmoviept-lab/rea/commit/67a4531be25d7bf393178c08007e3857eb47c1ad))
 * **browser:** pass retained trace rows and filters directly ([#16673](https://github.com/spongebobmoviept-lab/rea/issues/16673)) ([0171965](https://github.com/spongebobmoviept-lab/rea/commit/01719650d3f698b9c122147e10fcf7e9e418add3))
 * **browser:** reuse aligned step comparison context ([#16666](https://github.com/spongebobmoviept-lab/rea/issues/16666)) ([4cf68e6](https://github.com/spongebobmoviept-lab/rea/commit/4cf68e60346daba3a927960a82e61776ce5294e8))
+* **browser:** reuse captured script file identities ([#19194](https://github.com/spongebobmoviept-lab/rea/issues/19194)) ([6b642f6](https://github.com/spongebobmoviept-lab/rea/commit/6b642f69ef0e4205e5d302348e4b14544e943354))
 * **browser:** reuse observed worker classification ([#18595](https://github.com/spongebobmoviept-lab/rea/issues/18595)) ([5cc6e12](https://github.com/spongebobmoviept-lab/rea/commit/5cc6e12eb63f71b4eb968d6d9142baef87851017))
 * **browser:** reuse visited frame target order ([#18613](https://github.com/spongebobmoviept-lab/rea/issues/18613)) ([ea9ba44](https://github.com/spongebobmoviept-lab/rea/commit/ea9ba448122fcd9989532c5e0b8de92b0bc81d3e))
 * **browser:** share accessibility focus summary construction ([#16542](https://github.com/spongebobmoviept-lab/rea/issues/16542)) ([f3fb125](https://github.com/spongebobmoviept-lab/rea/commit/f3fb125428181ec77f010c87191592d3085cd05f))
@@ -1933,6 +1936,7 @@
 * share APK signing-block scheme schemas ([#18262](https://github.com/spongebobmoviept-lab/rea/issues/18262)) ([dcd2a08](https://github.com/spongebobmoviept-lab/rea/commit/dcd2a08fef13ddff5b6de74005aa42ace0e4b64b))
 * share application comparison coverage projection ([#17683](https://github.com/spongebobmoviept-lab/rea/issues/17683)) ([10ed3fd](https://github.com/spongebobmoviept-lab/rea/commit/10ed3fde0869809cf5bc9106e24df742f05343e5))
 * share Arm A/R vector slot metadata ([#18064](https://github.com/spongebobmoviept-lab/rea/issues/18064)) ([7e62169](https://github.com/spongebobmoviept-lab/rea/commit/7e621694ea325cdc9528378799ab205ce17d02a6))
+* share artifact command cleanup projection ([#19191](https://github.com/spongebobmoviept-lab/rea/issues/19191)) ([cee8942](https://github.com/spongebobmoviept-lab/rea/commit/cee8942c7828d6ecd257f91a91b79516ea537f05))
 * share artifact context in Go and Rust views ([#18201](https://github.com/spongebobmoviept-lab/rea/issues/18201)) ([f8c19aa](https://github.com/spongebobmoviept-lab/rea/commit/f8c19aa87203e952f2387178530733eb11c8d59e))
 * share artifact directory path syntax ([#18040](https://github.com/spongebobmoviept-lab/rea/issues/18040)) ([947f418](https://github.com/spongebobmoviept-lab/rea/commit/947f418e4059bb6d0e89644c7610d4a91dfc1195))
 * share artifact extraction probe construction ([#18453](https://github.com/spongebobmoviept-lab/rea/issues/18453)) ([d7d8ea7](https://github.com/spongebobmoviept-lab/rea/commit/d7d8ea7aa285ae8ea1dc8f7323978634e07e5ec2))
@@ -2016,9 +2020,11 @@
 * share fixed-width binary word formatting ([#17956](https://github.com/spongebobmoviept-lab/rea/issues/17956)) ([cb39274](https://github.com/spongebobmoviept-lab/rea/commit/cb39274aada7b048de669dd2582811f587b373e8))
 * share fixed-width regex hex escape decoding ([#18109](https://github.com/spongebobmoviept-lab/rea/issues/18109)) ([ffdcbef](https://github.com/spongebobmoviept-lab/rea/commit/ffdcbefd79b91646ecdde07c5c6fa9cb14b80558))
 * share function relationship fact output ([#18445](https://github.com/spongebobmoviept-lab/rea/issues/18445)) ([d8d8f0a](https://github.com/spongebobmoviept-lab/rea/commit/d8d8f0aad1c394db6838e14e5a260dc86c993e4d))
+* share Ghidra analyzer name discovery ([#19189](https://github.com/spongebobmoviept-lab/rea/issues/19189)) ([0136ebe](https://github.com/spongebobmoviept-lab/rea/commit/0136ebe653758f11db35901526cbef1e5234191b))
 * share Ghidra checkpoint verifier environment ([#18033](https://github.com/spongebobmoviept-lab/rea/issues/18033)) ([3f45b1a](https://github.com/spongebobmoviept-lab/rea/commit/3f45b1a6e293ec954eb7ae7283dd31e026e4e6c6))
 * share Ghidra FileBytes attestation checks ([#18043](https://github.com/spongebobmoviept-lab/rea/issues/18043)) ([47dbde9](https://github.com/spongebobmoviept-lab/rea/commit/47dbde9b08a85f3e39acbbf0351809c4bb37db17))
 * share Ghidra fixture command cleanup ([#19141](https://github.com/spongebobmoviept-lab/rea/issues/19141)) ([0531f54](https://github.com/spongebobmoviept-lab/rea/commit/0531f545442304d92696a7ceb6027de3d62c5d9f))
+* share Ghidra inventory entry ordering ([#19190](https://github.com/spongebobmoviept-lab/rea/issues/19190)) ([542f59e](https://github.com/spongebobmoviept-lab/rea/commit/542f59ec0343bab17825b06450a25dc3344fd3ae))
 * share Ghidra launch duration parsing ([#18016](https://github.com/spongebobmoviept-lab/rea/issues/18016)) ([4288ac2](https://github.com/spongebobmoviept-lab/rea/commit/4288ac294d53512b0356d823aca775ff428f03e0))
 * share Ghidra load image parity checks ([#19180](https://github.com/spongebobmoviept-lab/rea/issues/19180)) ([c39c08b](https://github.com/spongebobmoviept-lab/rea/commit/c39c08b0905c067830fdd169d3c3723cb1e0f3cd))
 * share Ghidra MIPS verifier calls ([#18031](https://github.com/spongebobmoviept-lab/rea/issues/18031)) ([02a975d](https://github.com/spongebobmoviept-lab/rea/commit/02a975de8c1b65ae334844fc9fe64c0695568f56))
@@ -2028,6 +2034,7 @@
 * share Ghidra verifier phase reports ([#18023](https://github.com/spongebobmoviept-lab/rea/issues/18023)) ([1339243](https://github.com/spongebobmoviept-lab/rea/commit/133924356ffa2f57b978e6981ae4e759eb80bccb))
 * share Ghidra verifier project snapshots ([#18213](https://github.com/spongebobmoviept-lab/rea/issues/18213)) ([da3d738](https://github.com/spongebobmoviept-lab/rea/commit/da3d738a94b22990f782f95dac50a205a732ec44))
 * share Go metadata page construction ([#17922](https://github.com/spongebobmoviept-lab/rea/issues/17922)) ([80c8739](https://github.com/spongebobmoviept-lab/rea/commit/80c873971fda03b484615b14ff15e52b084293ef))
+* share GPU and media asset layout reads ([#19192](https://github.com/spongebobmoviept-lab/rea/issues/19192)) ([28133a6](https://github.com/spongebobmoviept-lab/rea/commit/28133a69220e881a2fb6328239cbae0595f4f006))
 * share GPU view field matching ([#17675](https://github.com/spongebobmoviept-lab/rea/issues/17675)) ([525e8a0](https://github.com/spongebobmoviept-lab/rea/commit/525e8a09d7334f9b4457411c279df7b409e42067))
 * share GPU Zstandard frame checks across refill ([#19118](https://github.com/spongebobmoviept-lab/rea/issues/19118)) ([3f128e2](https://github.com/spongebobmoviept-lab/rea/commit/3f128e2e1308efa72a8f667df521cd2111b6183c))
 * share graph ordering diagnostics ([#18359](https://github.com/spongebobmoviept-lab/rea/issues/18359)) ([bf403ab](https://github.com/spongebobmoviept-lab/rea/commit/bf403abbaf2513afbb81b33762d9eae0a9513e26))
