@@ -2,7 +2,7 @@
 ---
 
 
-## [7.1.0](https://github.com/spongebobmoviept-lab/rea/compare/rea-agents-7.0.0...rea-agents-7.1.0) (2026-12-12)
+## [7.1.0](https://github.com/spongebobmoviept-lab/rea/compare/rea-agents-7.0.0...rea-agents-7.1.0) (2026-12-13)
 
 
 ### ⚠ BREAKING CHANGES
@@ -491,6 +491,7 @@
 * **ci:** narrow the Android metadata checkout ([#15794](https://github.com/spongebobmoviept-lab/rea/issues/15794)) ([38a0750](https://github.com/spongebobmoviept-lab/rea/commit/38a075041b469ea31ad3a59dffc05bc56e38bed1))
 * **ci:** narrow the Windows native build checkout ([#15854](https://github.com/spongebobmoviept-lab/rea/issues/15854)) ([f5a5e70](https://github.com/spongebobmoviept-lab/rea/commit/f5a5e7024b0eab3ed0b2afe8cdc44e27afaf1547))
 * **ci:** narrow the Windows NativeAOT fixture checkout ([#15462](https://github.com/spongebobmoviept-lab/rea/issues/15462)) ([6a06b3d](https://github.com/spongebobmoviept-lab/rea/commit/6a06b3defa2899057fe95901d33fb23b6bdcb047))
+* **ci:** reuse the package build for Inspector verification ([#19351](https://github.com/spongebobmoviept-lab/rea/issues/19351)) ([22f3292](https://github.com/spongebobmoviept-lab/rea/commit/22f3292724fdc3f0011ceadfdda230f961cbdb59))
 * **ci:** scan reason markers only for matching guard expressions ([#17899](https://github.com/spongebobmoviept-lab/rea/issues/17899)) ([0e87639](https://github.com/spongebobmoviept-lab/rea/commit/0e876394b223ea152c17daada2b2e8fdf1bbc579))
 * **ci:** skip budget exemption scans when the marker is absent ([#17903](https://github.com/spongebobmoviept-lab/rea/issues/17903)) ([3a5e1b4](https://github.com/spongebobmoviept-lab/rea/commit/3a5e1b4986194e281c724d85d71859654d265dda))
 * **ci:** summarize coverage on qualification shards ([#15145](https://github.com/spongebobmoviept-lab/rea/issues/15145)) ([4446a71](https://github.com/spongebobmoviept-lab/rea/commit/4446a71d705d840c4d4cf2a1a864e200d02ff520))
@@ -2911,6 +2912,7 @@
 * **firmware:** share the short positional read fixture ([#16953](https://github.com/spongebobmoviept-lab/rea/issues/16953)) ([2ddfb36](https://github.com/spongebobmoviept-lab/rea/commit/2ddfb362ff3652eaab88f73f112bca3674933b19))
 * **firmware:** share Thumb literal classification fixtures ([#17141](https://github.com/spongebobmoviept-lab/rea/issues/17141)) ([ee20f0f](https://github.com/spongebobmoviept-lab/rea/commit/ee20f0f6958b451af55176337a394f17ec752212))
 * **firmware:** share two-volume UBI fixture block setup ([#17561](https://github.com/spongebobmoviept-lab/rea/issues/17561)) ([6d3a798](https://github.com/spongebobmoviept-lab/rea/commit/6d3a798876d95dd2ba1d453b81da79046d7b46cd))
+* **firmware:** verify exact SVD names after vector page continuation ([#19305](https://github.com/spongebobmoviept-lab/rea/issues/19305)) ([0fa2847](https://github.com/spongebobmoviept-lab/rea/commit/0fa284734038104e279811da0cdd678fa51fc7d2))
 * **fit:** share incomplete zero padding fixtures ([#17013](https://github.com/spongebobmoviept-lab/rea/issues/17013)) ([50f9b9d](https://github.com/spongebobmoviept-lab/rea/commit/50f9b9dc39ec057c02fc96f602eab808bb160a7b))
 * fix false-pass assertions, consolidate suites, and close coverage gaps ([#15519](https://github.com/spongebobmoviept-lab/rea/issues/15519)) ([a698376](https://github.com/spongebobmoviept-lab/rea/commit/a69837647b8757b4b7db00b44fa3285265063ba3))
 * **fixtures:** reuse shared record guard ([#17609](https://github.com/spongebobmoviept-lab/rea/issues/17609)) ([1c55572](https://github.com/spongebobmoviept-lab/rea/commit/1c55572d4808bb0a2892520bcdcf2b799ce1d83e))
