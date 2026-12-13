@@ -7,6 +7,7 @@
 
 ### ⚠ BREAKING CHANGES
 
+* **javascript:** report React Native bundles, including Hermes bytecode, as application JavaScript ([#15135](https://github.com/spongebobmoviept-lab/rea/issues/15135))
 * **nuget:** dependency_groups[].dependencies[].development_dependency is removed. Read identity.development_dependency instead.
 * **sqlite:** inspect_sqlite_database with detail omitted now returns its retained summary when complete Evidence exceeds the agent result budget in a session that can page it. Pass detail "complete" (CLI --detail complete) for complete inline delivery.
 * **rizin:** restrict asm_bits to 4, 8, 16, 32 or 64 ([#10005](https://github.com/spongebobmoviept-lab/rea/issues/10005))
@@ -214,6 +215,7 @@
 * **cli:** preserve command status after complete pipe reads ([#4038](https://github.com/spongebobmoviept-lab/rea/issues/4038)) ([fe128d5](https://github.com/spongebobmoviept-lab/rea/commit/fe128d518b0fc887d15d43cf9e40e520164134c6))
 * **cli:** preserve output filters after legacy slices ([94c16cf](https://github.com/spongebobmoviept-lab/rea/commit/94c16cf9d1145448106aeb6c8c1d0b085381fc40))
 * **cli:** preserve update notices in terminal full output ([#18629](https://github.com/spongebobmoviept-lab/rea/issues/18629)) ([f70853c](https://github.com/spongebobmoviept-lab/rea/commit/f70853c0ff640cae757a6eb33468e801142bc860))
+* **cli:** print at most one JavaScript source progress line a second ([#19374](https://github.com/spongebobmoviept-lab/rea/issues/19374)) ([f7a94ff](https://github.com/spongebobmoviept-lab/rea/commit/f7a94ff7e22168b49514daeb94d413e2ca7b0113))
 * **cli:** refresh the update notice cache after clock rollback ([#19273](https://github.com/spongebobmoviept-lab/rea/issues/19273)) ([e60ac94](https://github.com/spongebobmoviept-lab/rea/commit/e60ac94d67b073315b0bad0e678f828d6c669830))
 * **cli:** reject non-integer output filter indices ([#15491](https://github.com/spongebobmoviept-lab/rea/issues/15491)) ([2c78ff1](https://github.com/spongebobmoviept-lab/rea/commit/2c78ff1f755e6c13a0fe436de88aa3b1e9c96e00))
 * **cli:** reject unmatched closing brackets in output filters ([0e88f0c](https://github.com/spongebobmoviept-lab/rea/commit/0e88f0c6c46d5577336472baea7b142ce2d2b9ce))
@@ -250,6 +252,7 @@
 * **desktop:** bound retained inventory pages by bytes ([#18565](https://github.com/spongebobmoviept-lab/rea/issues/18565)) ([ba04114](https://github.com/spongebobmoviept-lab/rea/commit/ba041144df0449a7525141d1568b6f673d8fcd05))
 * **desktop:** install the packages that provided a package file's virtual dependencies ([#15779](https://github.com/spongebobmoviept-lab/rea/issues/15779)) ([82ce15e](https://github.com/spongebobmoviept-lab/rea/commit/82ce15e20ad3c13f8d846696297f2e63000956ad)), refs [#15682](https://github.com/spongebobmoviept-lab/rea/issues/15682)
 * **desktop:** keep agentenv helper results within REA's report contract ([5a021c5](https://github.com/spongebobmoviept-lab/rea/commit/5a021c5aa2253256f384e06b4f9cefdae2744427)), refs [#17495](https://github.com/spongebobmoviept-lab/rea/issues/17495)
+* **desktop:** name the build computer's Linux argument ceilings as fixed allowances ([#15258](https://github.com/spongebobmoviept-lab/rea/issues/15258)) ([b458ef8](https://github.com/spongebobmoviept-lab/rea/commit/b458ef8b6da98326e85eaa0c87ee9485b554b501))
 * **desktop:** recognize unpacked resources/app Electron applications ([#15632](https://github.com/spongebobmoviept-lab/rea/issues/15632)) ([05a9e8f](https://github.com/spongebobmoviept-lab/rea/commit/05a9e8fb660d5e9ea750d88edd139110fc970391))
 * **desktop:** refuse an invalid withheld-file handle as invalid, not as no free handle ([#15571](https://github.com/spongebobmoviept-lab/rea/issues/15571)) ([c082574](https://github.com/spongebobmoviept-lab/rea/commit/c082574efc2fcbc655745cf6afe58f2e6ea73b9c))
 * **desktop:** report a trajectory turn count above the safe integer range as unknown ([609c7d7](https://github.com/spongebobmoviept-lab/rea/commit/609c7d70b0766e97c8aca491c32362d4e47ad7e1))
@@ -339,6 +342,7 @@
 * **javascript:** name static checkpoint ceiling as fixed allowance ([#19345](https://github.com/spongebobmoviept-lab/rea/issues/19345)) ([84ba0eb](https://github.com/spongebobmoviept-lab/rea/commit/84ba0ebd98da4cbe575f39d095407445394f4eba))
 * **javascript:** name the worker request frame allowance as fixed ([#19366](https://github.com/spongebobmoviept-lab/rea/issues/19366)) ([d223150](https://github.com/spongebobmoviept-lab/rea/commit/d223150cf101d18786778ad12a33b9a7e6f2cf86))
 * **javascript:** recover webpack chunks with array module tables ([#13829](https://github.com/spongebobmoviept-lab/rea/issues/13829)) ([aeca62b](https://github.com/spongebobmoviept-lab/rea/commit/aeca62b117abc3b9677ad3f9384749e2339994a3))
+* **javascript:** report React Native bundles, including Hermes bytecode, as application JavaScript ([#15135](https://github.com/spongebobmoviept-lab/rea/issues/15135)) ([cfd989e](https://github.com/spongebobmoviept-lab/rea/commit/cfd989e7ad02c0c1826eae2bd1d6d34b2cdd4fe0))
 * **javascript:** resolve Electron paths held in definite constants ([#9540](https://github.com/spongebobmoviept-lab/rea/issues/9540)) ([fafde7b](https://github.com/spongebobmoviept-lab/rea/commit/fafde7b243fae4ef808d6cbe13780420536721d5))
 * **javascript:** retain import edges through cyclic mutation aliases ([#15279](https://github.com/spongebobmoviept-lab/rea/issues/15279)) ([eeba69c](https://github.com/spongebobmoviept-lab/rea/commit/eeba69c9aae30c4cbd36426a042ccf44ec9d1216))
 * **javascript:** scope candidate this event receivers ([#4656](https://github.com/spongebobmoviept-lab/rea/issues/4656)) ([1794085](https://github.com/spongebobmoviept-lab/rea/commit/17940852ed2a3123e950e3a8f085ad1fc00ee52d))
@@ -2587,6 +2591,7 @@
 * **captures:** describe protobuf page budget ([#15280](https://github.com/spongebobmoviept-lab/rea/issues/15280)) ([4b8019e](https://github.com/spongebobmoviept-lab/rea/commit/4b8019ec4c50772b5f5db32337d2dcc3484ef941))
 * **captures:** describe qlog page budget ([#15290](https://github.com/spongebobmoviept-lab/rea/issues/15290)) ([326b3d6](https://github.com/spongebobmoviept-lab/rea/commit/326b3d664388f05e0831f22830a12526b937a41f))
 * **clients:** state client tool-count limits and how to narrow REA's catalog ([#15446](https://github.com/spongebobmoviept-lab/rea/issues/15446)) ([1a85e2f](https://github.com/spongebobmoviept-lab/rea/commit/1a85e2f4f5d61c68a93fa696fda2bc8ad1d147a2))
+* **cli:** include Evidence output in artifact summary examples ([#15697](https://github.com/spongebobmoviept-lab/rea/issues/15697)) ([f7439f8](https://github.com/spongebobmoviept-lab/rea/commit/f7439f845579ffccc3c9884bd8d3c3e14e5146e6))
 * **cli:** list endpoint comparison among evidence-bundle commands ([#15274](https://github.com/spongebobmoviept-lab/rea/issues/15274)) ([86d1504](https://github.com/spongebobmoviept-lab/rea/commit/86d15047a99d75a99512393fec6e8d03adecaab6))
 * **cline:** explain heap exhaustion and how to raise each heap ([#15394](https://github.com/spongebobmoviept-lab/rea/issues/15394)) ([3394771](https://github.com/spongebobmoviept-lab/rea/commit/33947717457bb1e07a63cd31e899beb493c71542))
 * **contributing:** explain which Node.js Git hooks use ([#15448](https://github.com/spongebobmoviept-lab/rea/issues/15448)) ([1b0612c](https://github.com/spongebobmoviept-lab/rea/commit/1b0612c73ee22b0fdbd55df9e28c8f53e4a3c96d))
