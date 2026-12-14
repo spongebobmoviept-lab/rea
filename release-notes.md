@@ -2,11 +2,13 @@
 ---
 
 
-## [7.1.0](https://github.com/spongebobmoviept-lab/rea/compare/rea-agents-7.0.0...rea-agents-7.1.0) (2026-12-13)
+## [7.1.0](https://github.com/spongebobmoviept-lab/rea/compare/rea-agents-7.0.0...rea-agents-7.1.0) (2026-12-14)
 
 
 ### ⚠ BREAKING CHANGES
 
+* **native:** give inspect_binary_hardening a per-call max_table_entries budget ([#14772](https://github.com/spongebobmoviept-lab/rea/issues/14772))
+* **elf:** inspect_elf_debug_link now accepts an optional max_candidate_bytes parameter (requiring candidate_path), widens candidate.bytes to safe integers, and refuses candidates exceeding max_candidate_bytes with resource_constraint and details.limit while retaining the decoded image linkage in partial_observation instead of degrading to candidate_unreadable.
 * **native:** inspect_plist Evidence names the plist file (format plist, its own sha256) instead of the open executable.
 * **release-exposure:** summary.no_exposure_observed_in_assessed_checks is now nullable. It is null when no check was assessed (previously true). A consumer that read the flag as a strict boolean must treat null as "unknown", not as "no exposure".
 * **javascript:** report React Native bundles, including Hermes bytecode, as application JavaScript ([#15135](https://github.com/spongebobmoviept-lab/rea/issues/15135))
@@ -51,11 +53,13 @@
 * **artifacts:** read ESP8266 images when the caller names the chip ([#16662](https://github.com/spongebobmoviept-lab/rea/issues/16662)) ([639da1a](https://github.com/spongebobmoviept-lab/rea/commit/639da1a3cf8ec1bf573cc6908db5fc529191d1f7))
 * **artifacts:** read precompiled Lua chunks as lua-bytecode ([#18416](https://github.com/spongebobmoviept-lab/rea/issues/18416)) ([64251b3](https://github.com/spongebobmoviept-lab/rea/commit/64251b34a3831c9836170367739e376307f6390b))
 * **browser:** add screenshot bounds and region comparisons ([#2988](https://github.com/spongebobmoviept-lab/rea/issues/2988)) ([bb0941f](https://github.com/spongebobmoviept-lab/rea/commit/bb0941fcf3dd2f2dde9e1dfca1564a6359b7fe59))
+* **browser:** report changed regions and an optional diff image from screenshot comparison ([#17033](https://github.com/spongebobmoviept-lab/rea/issues/17033)) ([81a719f](https://github.com/spongebobmoviept-lab/rea/commit/81a719f7480abd3098e4c22d37eaae58335e25c5))
 * **build:** add non-turbo source-build path for freebsd ([#15247](https://github.com/spongebobmoviept-lab/rea/issues/15247)) ([cfaee2f](https://github.com/spongebobmoviept-lab/rea/commit/cfaee2f5f75e25d55f600a5e3647e580e82bd94f))
 * **config:** persist REA_WABT_BIN_DIRECTORY in the user config file ([30bac88](https://github.com/spongebobmoviept-lab/rea/commit/30bac88e18d3d79908e388c7c583dd3c4135a0ec))
 * **desktop:** suggest the resource, protobuf and UniFFI readers ([#17338](https://github.com/spongebobmoviept-lab/rea/issues/17338)) ([2827a32](https://github.com/spongebobmoviept-lab/rea/commit/2827a327d667bd6153e150278ed5a769e49ca7de))
 * **doctor:** report the configured workflow beside an audit-wide result ([#7004](https://github.com/spongebobmoviept-lab/rea/issues/7004)) ([7e7fb5b](https://github.com/spongebobmoviept-lab/rea/commit/7e7fb5b3e0fc819a32f5a0b0fe16d3646313c18c))
 * **dotnet:** inventory a managed assembly's enums, enum arguments and GUID literals ([#17366](https://github.com/spongebobmoviept-lab/rea/issues/17366)) ([c2ed07f](https://github.com/spongebobmoviept-lab/rea/commit/c2ed07fdc063a1e5cfc11c04326ecf0e3631fa36))
+* **elf:** add per-call max_candidate_bytes budget to inspect_elf_debug_link ([#14863](https://github.com/spongebobmoviept-lab/rea/issues/14863)) ([56cca5f](https://github.com/spongebobmoviept-lab/rea/commit/56cca5fd3ca905a308c3419873ff696156a1e596))
 * **evidence:** cluster artifacts from retained Evidence references and summaries ([#4589](https://github.com/spongebobmoviept-lab/rea/issues/4589)) ([7878d98](https://github.com/spongebobmoviept-lab/rea/commit/7878d98f302bb33db38055cb206eeffb00f98ce5))
 * **evidence:** page retained procedure aliases ([#9325](https://github.com/spongebobmoviept-lab/rea/issues/9325)) ([6a728ba](https://github.com/spongebobmoviept-lab/rea/commit/6a728ba419aa09867b4adff5477b9fcf99e631c2))
 * **evtx:** inventory Windows event log records offline ([aea385c](https://github.com/spongebobmoviept-lab/rea/commit/aea385cda1f940cc069ddabe469f94d49f03134b))
@@ -80,10 +84,14 @@
 * **native:** add read-only Windows process sampling (sample_windows_process) ([#17483](https://github.com/spongebobmoviept-lab/rea/issues/17483)) ([a4cb2b3](https://github.com/spongebobmoviept-lab/rea/commit/a4cb2b386675ff538a4bc674ce4ed90cc0cd3a48))
 * **native:** add Windows UI Automation and PrintWindow backend for observe_native_ui ([#17457](https://github.com/spongebobmoviept-lab/rea/issues/17457)) ([db62a2b](https://github.com/spongebobmoviept-lab/rea/commit/db62a2b31b8035be90166d77c3804d021bbe8904))
 * **native:** attribute Cortex-M MMIO regions on Ghidra instruction references ([#17386](https://github.com/spongebobmoviept-lab/rea/issues/17386)) ([6fb9643](https://github.com/spongebobmoviept-lab/rea/commit/6fb9643cbed4796d48d25cfbe35dd40367a0128b))
+* **native:** give inspect_binary_hardening a per-call max_table_entries budget ([#14772](https://github.com/spongebobmoviept-lab/rea/issues/14772)) ([5fd5d43](https://github.com/spongebobmoviept-lab/rea/commit/5fd5d4396070f6782062f29ee00ef7eaa5432cf8))
+* **native:** identify Fortran toolchains ([#16822](https://github.com/spongebobmoviept-lab/rea/issues/16822)) ([16b46e4](https://github.com/spongebobmoviept-lab/rea/commit/16b46e44dbfdcc73bc0fcc065ca1bbb7222a4f1e))
 * **native:** identify Nim, Zig, GHC, OCaml and D toolchains ([#16252](https://github.com/spongebobmoviept-lab/rea/issues/16252)) ([73582aa](https://github.com/spongebobmoviept-lab/rea/commit/73582aa342a731361de9d0b7f4658f6629ccb6a8))
 * **native:** recover UniFFI library interfaces from exports ([#17215](https://github.com/spongebobmoviept-lab/rea/issues/17215)) ([e1b66df](https://github.com/spongebobmoviept-lab/rea/commit/e1b66df5bc61072b5a4a7a641b6a12ce6a61cabd))
+* **native:** report whether a function's parameter list is fixed or variadic ([#14931](https://github.com/spongebobmoviept-lab/rea/issues/14931)) ([06223da](https://github.com/spongebobmoviept-lab/rea/commit/06223da7c94d3ab76f0e9a2dfab7bcaffe110850))
 * **native:** search instructions by mnemonic, operand and immediate ([#17094](https://github.com/spongebobmoviept-lab/rea/issues/17094)) ([47bc1d7](https://github.com/spongebobmoviept-lab/rea/commit/47bc1d7a85b1ffb47f27a26490d6d32feebda32b))
 * **packaging:** prepare a Windows portable runtime ([#2136](https://github.com/spongebobmoviept-lab/rea/issues/2136)) ([8bc6dfb](https://github.com/spongebobmoviept-lab/rea/commit/8bc6dfbe2a88b905e41d0519a937d609a0ff1e81))
+* **pcap:** admit Wireshark 5.x tshark and capinfos ([#16699](https://github.com/spongebobmoviept-lab/rea/issues/16699)) ([8b94f73](https://github.com/spongebobmoviept-lab/rea/commit/8b94f7371ff4f4dac180cd08c0c3e3776ab31cbe))
 * **setup:** register Mistral Vibe CLI client ([#15278](https://github.com/spongebobmoviept-lab/rea/issues/15278)) ([07de725](https://github.com/spongebobmoviept-lab/rea/commit/07de725f17f2d6a1cf76a9c348cdc9a45bb41f0f))
 * **sqlite:** project a retained summary of SQLite inspection Evidence ([9a2b179](https://github.com/spongebobmoviept-lab/rea/commit/9a2b1794c6d36281f03a6999a6d764edb778102d))
 * **website:** add a beginner's guide, case-study pictures and FAQ answers ([#16987](https://github.com/spongebobmoviept-lab/rea/issues/16987)) ([1da3afc](https://github.com/spongebobmoviept-lab/rea/commit/1da3afc139b862599003ca63869a79e48d8f446d))
@@ -103,6 +111,7 @@
 
 ### Bug Fixes
 
+* **adb:** read wireless serials that contain spaces ([#19334](https://github.com/spongebobmoviept-lab/rea/issues/19334)) ([bbbd7db](https://github.com/spongebobmoviept-lab/rea/commit/bbbd7dbc10145233485328bda879eb2fb1d67ab3))
 * **adb:** refuse device directories before pulling ([#15433](https://github.com/spongebobmoviept-lab/rea/issues/15433)) ([cad578e](https://github.com/spongebobmoviept-lab/rea/commit/cad578e74a637f01cf45a4954f9bda7eaedbea86))
 * **adb:** report listing pages as facts instead of partial coverage ([#15620](https://github.com/spongebobmoviept-lab/rea/issues/15620)) ([d59cfed](https://github.com/spongebobmoviept-lab/rea/commit/d59cfed040cc5190d584745d97c5d8c5b2700378))
 * **adb:** validate resolved launcher identity before starting apps ([#15420](https://github.com/spongebobmoviept-lab/rea/issues/15420)) ([4e4ad4c](https://github.com/spongebobmoviept-lab/rea/commit/4e4ad4cba3b24d65067596730848a94a048dedbe))
@@ -281,6 +290,7 @@
 * **dos-mz:** place wrapped header segments where the DOS loader does ([#19027](https://github.com/spongebobmoviept-lab/rea/issues/19027)) ([55ff0e3](https://github.com/spongebobmoviept-lab/rea/commit/55ff0e3e20cf014483a20df1085bf495b0c6a54e))
 * **dtbo:** keep coverage unknown beyond the declared image ([#15182](https://github.com/spongebobmoviept-lab/rea/issues/15182)) ([5c3c1ed](https://github.com/spongebobmoviept-lab/rea/commit/5c3c1edd72453746266691deca2c7355a8df9b0d))
 * **dwarf:** page compile units past 100000 and report next_offset ([#16813](https://github.com/spongebobmoviept-lab/rea/issues/16813)) ([273c138](https://github.com/spongebobmoviept-lab/rea/commit/273c1384511e43c9b3d60cc99ab1bc47b67e433e))
+* **electron:** recover IPC calls through proven bound methods ([#19403](https://github.com/spongebobmoviept-lab/rea/issues/19403)) ([9fed8ed](https://github.com/spongebobmoviept-lab/rea/commit/9fed8eddc9885b03bd1e31ed853698d07acf7073))
 * **electron:** replace redundant boolean union in inspect_electron_page input schema ([#16349](https://github.com/spongebobmoviept-lab/rea/issues/16349)) ([7b6b28f](https://github.com/spongebobmoviept-lab/rea/commit/7b6b28f2fa05568413fb3bc06013d89c8c043380))
 * **elf:** bound retained dependency pages by bytes ([#18553](https://github.com/spongebobmoviept-lab/rea/issues/18553)) ([981fe90](https://github.com/spongebobmoviept-lab/rea/commit/981fe90286afba8489014c88c210935c6aa0250b))
 * **enhanced:** verify Objective-C binding producer identity ([#7242](https://github.com/spongebobmoviept-lab/rea/issues/7242)) ([84ed987](https://github.com/spongebobmoviept-lab/rea/commit/84ed987062b27e62dbced972db67416cce5d8710))
@@ -296,6 +306,7 @@
 * **errors:** select the alternative that admits the omitted arguments ([687e90e](https://github.com/spongebobmoviept-lab/rea/commit/687e90ef377f9b471db4e64d470b0802417cf367)), refs [#15319](https://github.com/spongebobmoviept-lab/rea/issues/15319)
 * **errors:** vsix and pyc limit refusals state recovery from the measured requirement ([#15407](https://github.com/spongebobmoviept-lab/rea/issues/15407)) ([b211f21](https://github.com/spongebobmoviept-lab/rea/commit/b211f216d8dac0d8a9f78908c8a1f774faa935f0))
 * **evidence:** allow JSON paging without retaining page records ([#17805](https://github.com/spongebobmoviept-lab/rea/issues/17805)) ([0de81e7](https://github.com/spongebobmoviept-lab/rea/commit/0de81e7ecdf5d23ec35bbc6b32c67926c7b06a64))
+* **evidence:** point authentication refusals to the REA process heap ([#19402](https://github.com/spongebobmoviept-lab/rea/issues/19402)) ([e64c9e8](https://github.com/spongebobmoviept-lab/rea/commit/e64c9e82661e561761fe55043fd9ab1a2a3fccb2))
 * **evidence:** route web script export and WASM comparison through shared Evidence inputs ([#15385](https://github.com/spongebobmoviept-lab/rea/issues/15385)) ([fbfcad3](https://github.com/spongebobmoviept-lab/rea/commit/fbfcad3152af4eab7ad57dbc296316047a539d05))
 * **evm:** bound retained interface function pages by bytes ([#19089](https://github.com/spongebobmoviept-lab/rea/issues/19089)) ([4764adb](https://github.com/spongebobmoviept-lab/rea/commit/4764adb798e986f5f7a67a9cb9ad5ba8ce2dd126))
 * **evm:** separate host and limiter refusal remediation from error messages ([#16354](https://github.com/spongebobmoviept-lab/rea/issues/16354)) ([2fd5b0d](https://github.com/spongebobmoviept-lab/rea/commit/2fd5b0d666d83730d65a0ec253a8fbe1b96a9a56))
@@ -347,6 +358,7 @@
 * **i18n:** refine Bengali website translations ([#2142](https://github.com/spongebobmoviept-lab/rea/issues/2142)) ([8a31b42](https://github.com/spongebobmoviept-lab/rea/commit/8a31b4258cc58f7d8bc22d598b1dd33626ed92c0))
 * **ida:** bound each MCP HTTP reply message like stdio frames ([#15436](https://github.com/spongebobmoviept-lab/rea/issues/15436)) ([184e371](https://github.com/spongebobmoviept-lab/rea/commit/184e371e04d434b390b8e9b4af5a4b4212b8440b))
 * **ida:** list each xref source address once ([#15441](https://github.com/spongebobmoviept-lab/rea/issues/15441)) ([f559766](https://github.com/spongebobmoviept-lab/rea/commit/f559766c551fd630966dfad0c3d908fcc1f209ce))
+* **ida:** surface actionable error when headless decompile lacks pagination ([#8094](https://github.com/spongebobmoviept-lab/rea/issues/8094)) ([00ce075](https://github.com/spongebobmoviept-lab/rea/commit/00ce075e160304dd38b730e8eef2ffc26e12a0f9))
 * **il2cpp:** bound retained metadata pages by bytes ([#18567](https://github.com/spongebobmoviept-lab/rea/issues/18567)) ([368c8af](https://github.com/spongebobmoviept-lab/rea/commit/368c8af0432aca44fceb3a050fbc2e955e6d4e70))
 * **il2cpp:** link ELF images past JUMP_SLOT and imported bindings ([#11740](https://github.com/spongebobmoviept-lab/rea/issues/11740)) ([ae0d892](https://github.com/spongebobmoviept-lab/rea/commit/ae0d8922db7e70a50845bf9b3aa19470f3383eaf))
 * **investigation:** classify occupied retention capacity ([#19337](https://github.com/spongebobmoviept-lab/rea/issues/19337)) ([e171893](https://github.com/spongebobmoviept-lab/rea/commit/e171893bef7145a2626a3c1f0e9348851a67ac9d))
@@ -401,6 +413,7 @@
 * **mcp:** drain in-flight stdio requests on stdin EOF ([#17846](https://github.com/spongebobmoviept-lab/rea/issues/17846)) ([00d3507](https://github.com/spongebobmoviept-lab/rea/commit/00d350730cfb749ad9ef16354c69ed11631aa50b))
 * **mcp:** name a capable provider in capability_unavailable recovery ([#17439](https://github.com/spongebobmoviept-lab/rea/issues/17439)) ([413e8e6](https://github.com/spongebobmoviept-lab/rea/commit/413e8e68222f6e7788c6e847cfd1fc6b1117fa68))
 * **mcp:** name the string limit when a retained read crosses it ([#16932](https://github.com/spongebobmoviept-lab/rea/issues/16932)) ([5d81282](https://github.com/spongebobmoviept-lab/rea/commit/5d81282011a8bca404bfe42f2677659f567a823a))
+* **mcp:** resolve Windows git on PATH before launch ([#15129](https://github.com/spongebobmoviept-lab/rea/issues/15129)) ([5898213](https://github.com/spongebobmoviept-lab/rea/commit/58982131ea96a524515a1e61102f1bc3e92467fe))
 * **mcp:** serve input rules agents need within every client's schema budget ([#15393](https://github.com/spongebobmoviept-lab/rea/issues/15393)) ([bdba620](https://github.com/spongebobmoviept-lab/rea/commit/bdba620af3dff0bcfac837dc89e9d1c445a6dc6d))
 * **mcp:** serve refinement-only input rules agents need before the first call ([#15437](https://github.com/spongebobmoviept-lab/rea/issues/15437)) ([d958391](https://github.com/spongebobmoviept-lab/rea/commit/d958391201835383212d0fef6b5166c4056a2b04)), refs [#15311](https://github.com/spongebobmoviept-lab/rea/issues/15311)
 * **mcuboot:** read SHA-384 and SHA-512 key hashes ([fffe51f](https://github.com/spongebobmoviept-lab/rea/commit/fffe51f5bbc17bdeac4d1278be863aa40e620341))
@@ -462,6 +475,7 @@
 * **release:** confirm npm absence with an exact-version lookup ([#15233](https://github.com/spongebobmoviept-lab/rea/issues/15233)) ([fbb113b](https://github.com/spongebobmoviept-lab/rea/commit/fbb113b0d0a15f762ad9492e3c4953b5f5297b60))
 * **release:** preserve migration diagrams during release-note verification ([#19034](https://github.com/spongebobmoviept-lab/rea/issues/19034)) ([63c5d72](https://github.com/spongebobmoviept-lab/rea/commit/63c5d726bb14863336cb55830cc7723c8b6d654c))
 * **release:** recover verified versions after npm advances ([#15234](https://github.com/spongebobmoviept-lab/rea/issues/15234)) ([4886a40](https://github.com/spongebobmoviept-lab/rea/commit/4886a406f9c86f7a286ea20cc1a9b46c2bfd3913))
+* **release:** update the Cursor skill version pin with releases ([#17050](https://github.com/spongebobmoviept-lab/rea/issues/17050)) ([9f90a42](https://github.com/spongebobmoviept-lab/rea/commit/9f90a425aa360f9ad7515cca5d773855aeab04ab))
 * **resources:** refuse Windows names ending in a dot or space ([#15653](https://github.com/spongebobmoviept-lab/rea/issues/15653)) ([61f1ded](https://github.com/spongebobmoviept-lab/rea/commit/61f1dede46378364c6b182a192fa793a5f9258b4))
 * **rizin:** report close during server shutdown as an owner-closed cancellation ([#15440](https://github.com/spongebobmoviept-lab/rea/issues/15440)) ([34f6ac1](https://github.com/spongebobmoviept-lab/rea/commit/34f6ac1ec3d993385fbb8e9dab3e59422e06e6b8))
 * **rizin:** restrict asm_bits to 4, 8, 16, 32 or 64 ([#10005](https://github.com/spongebobmoviept-lab/rea/issues/10005)) ([92eab9d](https://github.com/spongebobmoviept-lab/rea/commit/92eab9d3501c4a205a90d42dd114ed79d4f906a9))
@@ -550,6 +564,8 @@
 * **artifacts:** isolate offline session composition from deep providers ([#15194](https://github.com/spongebobmoviept-lab/rea/issues/15194)) ([aa01be1](https://github.com/spongebobmoviept-lab/rea/commit/aa01be1d0d5b333ce659024e5627455ca38cb1fa))
 * **artifacts:** verify and decode journal header pages in one pass ([#15835](https://github.com/spongebobmoviept-lab/rea/issues/15835)) ([76c4e7f](https://github.com/spongebobmoviept-lab/rea/commit/76c4e7fa184c5749682dc076ba5b02c0f9b6e898))
 * **audit:** avoid copying complete log lines ([#15184](https://github.com/spongebobmoviept-lab/rea/issues/15184)) ([2910817](https://github.com/spongebobmoviept-lab/rea/commit/291081729c2dd7565e0518687923a9f265ab0e49))
+* **build:** share runtime emit across hosts and check types separately ([bcba510](https://github.com/spongebobmoviept-lab/rea/commit/bcba51036aa2c7939aef9e5394bad0e51d828345))
+* **build:** skip duplicate type checking and reuse the Linux build on Windows ([#19311](https://github.com/spongebobmoviept-lab/rea/issues/19311)) ([bcba510](https://github.com/spongebobmoviept-lab/rea/commit/bcba51036aa2c7939aef9e5394bad0e51d828345))
 * **ci:** confirm test-only macOS selection on Linux ([#15203](https://github.com/spongebobmoviept-lab/rea/issues/15203)) ([c12177c](https://github.com/spongebobmoviept-lab/rea/commit/c12177ce0dec26450538c6c7d71e04a345006780))
 * **ci:** narrow the Android metadata checkout ([#15794](https://github.com/spongebobmoviept-lab/rea/issues/15794)) ([38a0750](https://github.com/spongebobmoviept-lab/rea/commit/38a075041b469ea31ad3a59dffc05bc56e38bed1))
 * **ci:** narrow the Windows native build checkout ([#15854](https://github.com/spongebobmoviept-lab/rea/issues/15854)) ([f5a5e70](https://github.com/spongebobmoviept-lab/rea/commit/f5a5e7024b0eab3ed0b2afe8cdc44e27afaf1547))
@@ -2675,6 +2691,7 @@
 * show the star history chart under the contributors ([#16931](https://github.com/spongebobmoviept-lab/rea/issues/16931)) ([2576839](https://github.com/spongebobmoviept-lab/rea/commit/2576839f0d54cf90d15b73d708a2e6c320ba2494))
 * **skill:** document UEFI, Android view, and budget refusal workflows ([#17452](https://github.com/spongebobmoviept-lab/rea/issues/17452)) ([9747d80](https://github.com/spongebobmoviept-lab/rea/commit/9747d80a75833594973c08d3f193290e451b8dbe)), refs [#17389](https://github.com/spongebobmoviept-lab/rea/issues/17389)
 * **skill:** explain target failure recovery ([#18191](https://github.com/spongebobmoviept-lab/rea/issues/18191)) ([269a039](https://github.com/spongebobmoviept-lab/rea/commit/269a039855375b2d29054657ca5a368eab481893))
+* **skill:** flag hidden-window throttling in passive browser observation ([#3124](https://github.com/spongebobmoviept-lab/rea/issues/3124)) ([bae0f23](https://github.com/spongebobmoviept-lab/rea/commit/bae0f23d2a05971d9eb2bb5ebe075efe1ee9c36d))
 * **skill:** pass --detail complete in JS CLI recipe ([#18502](https://github.com/spongebobmoviept-lab/rea/issues/18502)) ([a0c65f2](https://github.com/spongebobmoviept-lab/rea/commit/a0c65f23dec85c1091c374f54ffb051d892b02a2))
 * **skill:** replace the staged workflow with the rules it encodes ([#10374](https://github.com/spongebobmoviept-lab/rea/issues/10374)) ([296410b](https://github.com/spongebobmoviept-lab/rea/commit/296410b97761729dd0b76bb451ee43596287f5d9))
 * **skills:** add a bug fix skill and update tool design and test audit skills ([#15400](https://github.com/spongebobmoviept-lab/rea/issues/15400)) ([1fd22f9](https://github.com/spongebobmoviept-lab/rea/commit/1fd22f9783c4fa23dffbd1ff59dff7f060242c52))
@@ -3080,6 +3097,7 @@
 * **hermes:** share YAML registration fixtures ([#19350](https://github.com/spongebobmoviept-lab/rea/issues/19350)) ([854efa5](https://github.com/spongebobmoviept-lab/rea/commit/854efa5734ffd2cc958bdfa88d712cd95e0910e4))
 * **hopper:** share launcher verification fixtures ([#17532](https://github.com/spongebobmoviept-lab/rea/issues/17532)) ([40861e9](https://github.com/spongebobmoviept-lab/rea/commit/40861e9980431374e424b9279cb22ceb4e899396))
 * **hopper:** share mocked reply validation ([#16936](https://github.com/spongebobmoviept-lab/rea/issues/16936)) ([119b8b1](https://github.com/spongebobmoviept-lab/rea/commit/119b8b129b6e005b2f0f7b17536eb5bfeb8c36f1))
+* **hopper:** stop the oversized-frame fixture at the refusal boundary ([#19404](https://github.com/spongebobmoviept-lab/rea/issues/19404)) ([c8f4907](https://github.com/spongebobmoviept-lab/rea/commit/c8f4907d50d0e43449f8d3d52f005447d8191f27))
 * **hopper:** wait for the bridge to accept before queueing a reconnect ([#15398](https://github.com/spongebobmoviept-lab/rea/issues/15398)) ([313365b](https://github.com/spongebobmoviept-lab/rea/commit/313365bdfbcfdc95426560f4164b5ae0f4356509))
 * **ida:** compare verifier reads in one database state ([#16483](https://github.com/spongebobmoviept-lab/rea/issues/16483)) ([fe29cab](https://github.com/spongebobmoviept-lab/rea/commit/fe29cab95a436b7fa51da931d561e5a752fcd073))
 * **ida:** share Windows fixture cleanup ([4e1766f](https://github.com/spongebobmoviept-lab/rea/commit/4e1766f4030d3123277710ff3809410a81237570))
@@ -3683,6 +3701,7 @@
 * bound the reverse-tools mutation preflight heap ([844e89f](https://github.com/spongebobmoviept-lab/rea/commit/844e89f119117f89fcd132feae3e498714118341))
 * **deps:** update Node and Go setup actions ([#16908](https://github.com/spongebobmoviept-lab/rea/issues/16908)) ([2f8f484](https://github.com/spongebobmoviept-lab/rea/commit/2f8f484a7c1ccb7e1418b6fe03e0a33acb19885b))
 * **hooks:** check the advertised-schema summary before pushing source changes ([#15428](https://github.com/spongebobmoviept-lab/rea/issues/15428)) ([866ff01](https://github.com/spongebobmoviept-lab/rea/commit/866ff0104f26dbed9c2efad3b3428ced7a33f3c9))
+* report progress from fast built test shards ([#14685](https://github.com/spongebobmoviept-lab/rea/issues/14685)) ([68a7e55](https://github.com/spongebobmoviept-lab/rea/commit/68a7e551277c9d5a6e014c4698880de847e95d9e))
 * **selection:** run the inventory guard when a change only removes tests ([#18964](https://github.com/spongebobmoviept-lab/rea/issues/18964)) ([e78b55f](https://github.com/spongebobmoviept-lab/rea/commit/e78b55f0da2cbba8fb9d8a3a31ff7d217bfba66f))
 * **test-selection:** run every portable test when error classification changes ([#15705](https://github.com/spongebobmoviept-lab/rea/issues/15705)) ([df081bf](https://github.com/spongebobmoviept-lab/rea/commit/df081bf7ac61538275ebe28e46e8d00d38910dd6))
 * **website:** refresh the contributor list weekly ([#17116](https://github.com/spongebobmoviept-lab/rea/issues/17116)) ([bce9e5d](https://github.com/spongebobmoviept-lab/rea/commit/bce9e5dbe97f20d21c818b7a595d34dfe569ed56))
