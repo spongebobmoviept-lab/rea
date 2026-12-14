@@ -7,6 +7,8 @@
 
 ### ⚠ BREAKING CHANGES
 
+* **native:** Calling `read_bytes` without `detail` now returns a retained summary when the serialized Evidence exceeds `delivery.agent_result_budget_bytes` (32,768 bytes by default). Pass `detail: "complete"` (or `--detail complete` in the CLI) for full inline raw bytes, or page the retained Evidence via `inspect_analysis_view` with `view: { kind: "evidence-json" }`.
+* **il2cpp:** inspect_il2cpp_metadata adds optional per-call budget parameters (with binary-linked budgets requiring binary_path) and reports details.limit with details.refusal.kind "adjustable_budget" instead of "fixed_ceiling" for file, report, container-table, type-text, and candidate-index budget refusals.
 * **native:** give inspect_binary_hardening a per-call max_table_entries budget ([#14772](https://github.com/spongebobmoviept-lab/rea/issues/14772))
 * **elf:** inspect_elf_debug_link now accepts an optional max_candidate_bytes parameter (requiring candidate_path), widens candidate.bytes to safe integers, and refuses candidates exceeding max_candidate_bytes with resource_constraint and details.limit while retaining the decoded image linkage in partial_observation instead of degrading to candidate_unreadable.
 * **native:** inspect_plist Evidence names the plist file (format plist, its own sha256) instead of the open executable.
@@ -53,9 +55,11 @@
 * **artifacts:** read ESP8266 images when the caller names the chip ([#16662](https://github.com/spongebobmoviept-lab/rea/issues/16662)) ([639da1a](https://github.com/spongebobmoviept-lab/rea/commit/639da1a3cf8ec1bf573cc6908db5fc529191d1f7))
 * **artifacts:** read precompiled Lua chunks as lua-bytecode ([#18416](https://github.com/spongebobmoviept-lab/rea/issues/18416)) ([64251b3](https://github.com/spongebobmoviept-lab/rea/commit/64251b34a3831c9836170367739e376307f6390b))
 * **browser:** add screenshot bounds and region comparisons ([#2988](https://github.com/spongebobmoviept-lab/rea/issues/2988)) ([bb0941f](https://github.com/spongebobmoviept-lab/rea/commit/bb0941fcf3dd2f2dde9e1dfca1564a6359b7fe59))
+* **browser:** list and capture file: pages at caller-allowed paths ([#17041](https://github.com/spongebobmoviept-lab/rea/issues/17041)) ([ddbbcfb](https://github.com/spongebobmoviept-lab/rea/commit/ddbbcfb26474bf7744544cd1ac0899ccd3c82fbd))
 * **browser:** report changed regions and an optional diff image from screenshot comparison ([#17033](https://github.com/spongebobmoviept-lab/rea/issues/17033)) ([81a719f](https://github.com/spongebobmoviept-lab/rea/commit/81a719f7480abd3098e4c22d37eaae58335e25c5))
 * **build:** add non-turbo source-build path for freebsd ([#15247](https://github.com/spongebobmoviept-lab/rea/issues/15247)) ([cfaee2f](https://github.com/spongebobmoviept-lab/rea/commit/cfaee2f5f75e25d55f600a5e3647e580e82bd94f))
 * **config:** persist REA_WABT_BIN_DIRECTORY in the user config file ([30bac88](https://github.com/spongebobmoviept-lab/rea/commit/30bac88e18d3d79908e388c7c583dd3c4135a0ec))
+* **darwin:** support packaged Swift helpers ([#19319](https://github.com/spongebobmoviept-lab/rea/issues/19319)) ([05613ee](https://github.com/spongebobmoviept-lab/rea/commit/05613ee30f7505a39dd893755f5b9173b03b5a35))
 * **desktop:** suggest the resource, protobuf and UniFFI readers ([#17338](https://github.com/spongebobmoviept-lab/rea/issues/17338)) ([2827a32](https://github.com/spongebobmoviept-lab/rea/commit/2827a327d667bd6153e150278ed5a769e49ca7de))
 * **doctor:** report the configured workflow beside an audit-wide result ([#7004](https://github.com/spongebobmoviept-lab/rea/issues/7004)) ([7e7fb5b](https://github.com/spongebobmoviept-lab/rea/commit/7e7fb5b3e0fc819a32f5a0b0fe16d3646313c18c))
 * **dotnet:** inventory a managed assembly's enums, enum arguments and GUID literals ([#17366](https://github.com/spongebobmoviept-lab/rea/issues/17366)) ([c2ed07f](https://github.com/spongebobmoviept-lab/rea/commit/c2ed07fdc063a1e5cfc11c04326ecf0e3631fa36))
@@ -75,6 +79,7 @@
 * **ghidra:** use GNU floating-point ABI attributes for recordless MIPS32 o32 ([#18760](https://github.com/spongebobmoviept-lab/rea/issues/18760)) ([b5d4402](https://github.com/spongebobmoviept-lab/rea/commit/b5d44023294f135540c5c4028af2d5cb6681567e))
 * **ghidra:** verify and pin the 32-bit ARM (armhf) lane ([#1922](https://github.com/spongebobmoviept-lab/rea/issues/1922)) ([b3cdd39](https://github.com/spongebobmoviept-lab/rea/commit/b3cdd39b52bfec81d7b72247a6c0efef57b23a42))
 * **gradle:** retain the component metadata location ([#16859](https://github.com/spongebobmoviept-lab/rea/issues/16859)) ([83c2929](https://github.com/spongebobmoviept-lab/rea/commit/83c2929662e419ef6b4d3c7ce2410204ed5e124f))
+* **il2cpp:** add per-call file, report, structure, and native-link budgets to inspect_il2cpp_metadata ([#14872](https://github.com/spongebobmoviept-lab/rea/issues/14872)) ([e6a115d](https://github.com/spongebobmoviept-lab/rea/commit/e6a115d7213bb08ad7a726589a5d2002f8d0f842))
 * **iso9660:** stream files across separated extents ([#15190](https://github.com/spongebobmoviept-lab/rea/issues/15190)) ([358e4e5](https://github.com/spongebobmoviept-lab/rea/commit/358e4e52ad25a8c61860fb7d6a2809e8d97cbb6d))
 * **javascript:** resolve package exports and imports wildcard patterns ([#2018](https://github.com/spongebobmoviept-lab/rea/issues/2018)) ([770ff69](https://github.com/spongebobmoviept-lab/rea/commit/770ff6979f71df5ec93276ff2fe5543e1d6d5b3a))
 * **managed:** inspect WPF BAML documents ([#17167](https://github.com/spongebobmoviept-lab/rea/issues/17167)) ([e594580](https://github.com/spongebobmoviept-lab/rea/commit/e5945805a478fdbc7ac0f311e1ca83b9e9eca998))
@@ -239,6 +244,7 @@
 * **cli:** reject non-integer output filter indices ([#15491](https://github.com/spongebobmoviept-lab/rea/issues/15491)) ([2c78ff1](https://github.com/spongebobmoviept-lab/rea/commit/2c78ff1f755e6c13a0fe436de88aa3b1e9c96e00))
 * **cli:** reject unmatched closing brackets in output filters ([0e88f0c](https://github.com/spongebobmoviept-lab/rea/commit/0e88f0c6c46d5577336472baea7b142ce2d2b9ce))
 * **cli:** render selector recovery with registered commands ([#18530](https://github.com/spongebobmoviept-lab/rea/issues/18530)) ([66bbec4](https://github.com/spongebobmoviept-lab/rea/commit/66bbec4a6f422ac49aa0b7b7567eaca9599ff280))
+* **cli:** report the fixed JSON stdin ceiling ([#19409](https://github.com/spongebobmoviept-lab/rea/issues/19409)) ([29a6704](https://github.com/spongebobmoviept-lab/rea/commit/29a6704d0ad84cfa46ea0025d0b563b7fe7b15c6))
 * **cli:** say array options repeat per value in help ([77b43be](https://github.com/spongebobmoviept-lab/rea/commit/77b43be692c55b6c5cc2b93c34f57fc13dbb7776))
 * **cli:** suggest npx rea-agents@latest setup in the update notice under npx ([#15251](https://github.com/spongebobmoviept-lab/rea/issues/15251)) ([02c6d3c](https://github.com/spongebobmoviept-lab/rea/commit/02c6d3c8bc637be49a4abb8bb130f8c25f491106))
 * **cli:** type output resource refusals ([#19336](https://github.com/spongebobmoviept-lab/rea/issues/19336)) ([8f7ede4](https://github.com/spongebobmoviept-lab/rea/commit/8f7ede47422d0a0dcd59aaafbf18a56946c8ba9c))
@@ -255,6 +261,7 @@
 * **cutter:** bound the pre-auth hello frame ([#16259](https://github.com/spongebobmoviept-lab/rea/issues/16259)) ([863651b](https://github.com/spongebobmoviept-lab/rea/commit/863651b26e867dee900008973466499d44d75bcc))
 * **cutter:** evict unauthenticated bridge peers when worker slots are full ([#16240](https://github.com/spongebobmoviept-lab/rea/issues/16240)) ([fb2f81e](https://github.com/spongebobmoviept-lab/rea/commit/fb2f81eac58bc54e7965e4ddc8452dbad7573312))
 * **cutter:** name list_cutter_sessions for cutter_command recovery ([#15796](https://github.com/spongebobmoviept-lab/rea/issues/15796)) ([b922dc0](https://github.com/spongebobmoviept-lab/rea/commit/b922dc037deac818f2cb92c00bf13387ad6ab117))
+* **cutter:** report the descriptor discovery allowance ([#19406](https://github.com/spongebobmoviept-lab/rea/issues/19406)) ([af8c5dd](https://github.com/spongebobmoviept-lab/rea/commit/af8c5dd7cc7681a597a1b2eff7f58a18ed143dfd))
 * **deb:** deliver inspect_deb_package within the agent result budget ([#15432](https://github.com/spongebobmoviept-lab/rea/issues/15432)) ([8ca74c4](https://github.com/spongebobmoviept-lab/rea/commit/8ca74c46c7a2db441a2a44304bd42a8acb0306dd))
 * **deb:** honor local PAX size deletions ([#19085](https://github.com/spongebobmoviept-lab/rea/issues/19085)) ([2a11475](https://github.com/spongebobmoviept-lab/rea/commit/2a1147580e8b15b94b8ba5e16fc2602ebdc490f7))
 * **deb:** honor local PAX text deletions in package inventories ([#17816](https://github.com/spongebobmoviept-lab/rea/issues/17816)) ([dd9dcd1](https://github.com/spongebobmoviept-lab/rea/commit/dd9dcd1084df6832bcf619c1c1e8b96bc539577e))
@@ -283,6 +290,7 @@
 * **devicetree:** keep limit recovery out of the refusal reason ([#15443](https://github.com/spongebobmoviept-lab/rea/issues/15443)) ([91b9999](https://github.com/spongebobmoviept-lab/rea/commit/91b9999d99fcc726346593d78a10626b2256a29f))
 * **devicetree:** read later FDT versions backwards compatible with v17 ([#14136](https://github.com/spongebobmoviept-lab/rea/issues/14136)) ([eb5cd34](https://github.com/spongebobmoviept-lab/rea/commit/eb5cd34258f35b7f12602c9fc95c4c9509c7be10))
 * **doctor:** check Hopper's Python framework on macOS ([#13167](https://github.com/spongebobmoviept-lab/rea/issues/13167)) ([3d04479](https://github.com/spongebobmoviept-lab/rea/commit/3d0447938417d51b4f0f4658515709ef0362efc2))
+* **doctor:** explain Claude Desktop launcher restrictions for Hopper ([#11685](https://github.com/spongebobmoviept-lab/rea/issues/11685)) ([98e4990](https://github.com/spongebobmoviept-lab/rea/commit/98e4990c2471dec921b80c4b3fb2499aa7620bb5))
 * **doctor:** omit package-runner cache shims from installations ([#15059](https://github.com/spongebobmoviept-lab/rea/issues/15059)) ([66ed787](https://github.com/spongebobmoviept-lab/rea/commit/66ed78735aab6490dd034b541b12d4d167ad47f8))
 * **doctor:** report configured WABT directory and origin ([#18189](https://github.com/spongebobmoviept-lab/rea/issues/18189)) ([2d62d5d](https://github.com/spongebobmoviept-lab/rea/commit/2d62d5d5186c2441f8add6b4c76fd077b8db7310))
 * **doctor:** stop offering Hopper setup where its installer cannot run ([#15633](https://github.com/spongebobmoviept-lab/rea/issues/15633)) ([6943bc3](https://github.com/spongebobmoviept-lab/rea/commit/6943bc32b5ec052927d32971f70e6f2431c60b39))
@@ -371,6 +379,7 @@
 * **javascript:** close recursive call cycles in member mutation analysis ([af2de07](https://github.com/spongebobmoviept-lab/rea/commit/af2de073f433c303d09723d376bd3427bb942d15))
 * **javascript:** explain manual recovery on unsupported hosts ([#11750](https://github.com/spongebobmoviept-lab/rea/issues/11750)) ([0635a23](https://github.com/spongebobmoviept-lab/rea/commit/0635a2301e865102bf11a9455aa83f5724a3324d))
 * **javascript:** explain relation omissions at semantic node ceilings ([#15295](https://github.com/spongebobmoviept-lab/rea/issues/15295)) ([e8419ac](https://github.com/spongebobmoviept-lab/rea/commit/e8419acaf51eeeda942f7e721f633c14158b0dfb))
+* **javascript:** invalidate the CommonJS loader after getter exposure ([#15021](https://github.com/spongebobmoviept-lab/rea/issues/15021)) ([efd329d](https://github.com/spongebobmoviept-lab/rea/commit/efd329d298272b214785ec25f8ebb300a9c7e6f0))
 * **javascript:** keep window-scoped IPC pairs unknown across edits ([bb90145](https://github.com/spongebobmoviept-lab/rea/commit/bb9014560ee7f1ffa18cd1b1bd7b7a0b064d1797))
 * **javascript:** match unchanged IPC handlers across application versions ([9dfebb7](https://github.com/spongebobmoviept-lab/rea/commit/9dfebb77d35b249d320e02f86f5bc6c4232f4363))
 * **javascript:** model TypeScript ambient namespaces and global augmentations ([#19012](https://github.com/spongebobmoviept-lab/rea/issues/19012)) ([9ef73e2](https://github.com/spongebobmoviept-lab/rea/commit/9ef73e2b9ee9e28c2e05186896f6876f94684035))
@@ -434,6 +443,7 @@
 * **native:** bound retained load image pages by bytes ([#18566](https://github.com/spongebobmoviept-lab/rea/issues/18566)) ([3f1b90d](https://github.com/spongebobmoviept-lab/rea/commit/3f1b90d619e6c08e0c279298cd3e003f7e921a56))
 * **native:** bump dispatch reader and workflow revisions for cache compatibility ([41d0ecf](https://github.com/spongebobmoviept-lab/rea/commit/41d0ecf7c9d9b9c96046b9853b646051064a2827))
 * **native:** continue adopted-protocol lists past unreadable entries ([ac9e66e](https://github.com/spongebobmoviept-lab/rea/commit/ac9e66ea312976e9191d292420b12df6ae7884a6))
+* **native:** enforce agent result budget on read_bytes ([#15457](https://github.com/spongebobmoviept-lab/rea/issues/15457)) ([c0b16f2](https://github.com/spongebobmoviept-lab/rea/commit/c0b16f25ff515e85fd43b29e6ffb1a2f027f5b9c))
 * **native:** honor cancellation during PE alias expansion ([#9063](https://github.com/spongebobmoviept-lab/rea/issues/9063)) ([7dc0356](https://github.com/spongebobmoviept-lab/rea/commit/7dc03565311e11401e19e9730ff2c7dd3a907ee3))
 * **native:** keep inspect_macho usable when dyld_info rejects the chained-fixups seg_count ([#15147](https://github.com/spongebobmoviept-lab/rea/issues/15147)) ([c552392](https://github.com/spongebobmoviept-lab/rea/commit/c5523922480e7a9e13c7a4732a45e22ed656d2f5))
 * **native:** map delegated procedure_address input errors to caller tool ([#19202](https://github.com/spongebobmoviept-lab/rea/issues/19202)) ([11d637a](https://github.com/spongebobmoviept-lab/rea/commit/11d637a182b12a73bb6747abcbebfccfa3a1ef60))
@@ -448,6 +458,7 @@
 * **nro:** exclude ASET header bytes from asset ranges ([#15185](https://github.com/spongebobmoviept-lab/rea/issues/15185)) ([c91c504](https://github.com/spongebobmoviept-lab/rea/commit/c91c504089557f048b72989c632f504954757d46))
 * **nuget:** keep a nested .nuspec in its folder role ([#19157](https://github.com/spongebobmoviept-lab/rea/issues/19157)) ([e8d0ff2](https://github.com/spongebobmoviept-lab/rea/commit/e8d0ff27e14c2dd8f3ce687265c9addc279a04d5))
 * **nuget:** read developmentDependency from package metadata ([#19155](https://github.com/spongebobmoviept-lab/rea/issues/19155)) ([23a2fbe](https://github.com/spongebobmoviept-lab/rea/commit/23a2fbe144b724ac258093e3da1b084f071e9cc2))
+* **nvs:** explain when max_entries caps output ([#19405](https://github.com/spongebobmoviept-lab/rea/issues/19405)) ([6536227](https://github.com/spongebobmoviept-lab/rea/commit/65362279a8ec730bff8c77e82a19610c1bd2fb37))
 * **oci:** keep unobserved directory identity unknown ([#15164](https://github.com/spongebobmoviept-lab/rea/issues/15164)) ([e98a1e6](https://github.com/spongebobmoviept-lab/rea/commit/e98a1e66ef231743144911e4dfd136bd7ad65f3f))
 * **oci:** recognize Docker foreign layers ([#15676](https://github.com/spongebobmoviept-lab/rea/issues/15676)) ([abada9b](https://github.com/spongebobmoviept-lab/rea/commit/abada9bc76d4fef2bdb9ca90d2ad203b861bc22f))
 * **ogg:** accept compatible OpusHead minor versions ([#16009](https://github.com/spongebobmoviept-lab/rea/issues/16009)) ([2a96f92](https://github.com/spongebobmoviept-lab/rea/commit/2a96f92293bb0916c994bf0a24a44686419cbae2))
